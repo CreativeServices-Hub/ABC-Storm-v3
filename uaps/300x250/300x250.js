@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"300x250_atlas_1", frames: [[0,0,600,500],[602,0,600,500],[1204,0,600,500],[0,502,600,500],[602,502,600,500],[1204,502,600,500],[0,1004,600,500],[602,1004,600,500],[1204,1004,450,375]]}
+		{name:"300x250_atlas_1", frames: [[0,0,600,500],[602,0,600,500],[1204,0,600,500],[0,502,600,500],[602,502,600,500],[1204,502,600,500],[0,1004,600,500],[1054,1004,485,46],[602,1004,450,375]]}
 ];
 
 
@@ -76,7 +76,7 @@ lib.ssMetadata = [
 
 
 
-(lib.ABCStorm_0000s_0005_WhetheritsfloodingpowerissuesorACtroubleafterthesto = function() {
+(lib.Bitmap29 = function() {
 	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
@@ -174,15 +174,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABCStorm_0000s_0005_WhetheritsfloodingpowerissuesorACtroubleafterthesto();
-	this.instance.setTransform(0,0,0.5,0.5);
+	this.instance = new lib.Bitmap29();
+	this.instance.setTransform(58,65,0.3649,0.3656);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+p.nominalBounds = new cjs.Rectangle(58,65,177,16.799999999999997);
 
 
 (lib.Symbol4 = function(mode,startPosition,loop,reversed) {
@@ -291,7 +291,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(122,107.8,184.3,155.2);
+p.nominalBounds = new cjs.Rectangle(132.3,107.8,174,155.2);
 // library properties:
 lib.properties = {
 	id: '9FA99D0F9C2E48C29809E9EC1F5DD453',
